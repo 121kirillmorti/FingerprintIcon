@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fingerprint Icon</string>
+    <string name="xposeddescription">Custom lock-screen fingerprint icon for Android 17 / Pixel 6a GSI.</string>
+</resources>
